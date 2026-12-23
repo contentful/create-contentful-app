@@ -36,7 +36,7 @@
     "fs-extra": "11.4.1",
     "husky": "9.1.7",
     "lint-staged": "17.6.0",
-    "mocha": "11.8.0",
+    "mocha": "11.8.2",
     "nx": "23.3.0",
     "prettier": "2.8.8",
     "proxyquire": "2.1.3",
